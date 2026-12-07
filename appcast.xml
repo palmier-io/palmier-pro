@@ -1169,6 +1169,7 @@
             <sparkle:version>101</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate/>
             <enclosure
                 url="https://github.com/palmier-io/palmier-pro/releases/download/v1.0.1/PalmierPro.dmg"
                 length="116343604"
