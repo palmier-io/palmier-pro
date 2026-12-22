@@ -1260,5 +1260,17 @@
                 type="application/octet-stream"
                 sparkle:edSignature="V5RBsrfUYAOrHorxS4KAJ4g2a6X8Nx+KVhl0SVZeku+xCXyo6a/DVjBq77+J5gVMYR/uNE0JxqCUXHqBbGLwAQ=="/>
         </item>
+        <item>
+            <title>Version 1.1.0</title>
+            <pubDate>Tue, 22 Dec 2026 06:33:05 +0000</pubDate>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/palmier-io/palmier-pro/releases/download/v1.1.0/PalmierPro.dmg"
+                length="114404009"
+                type="application/octet-stream"
+                sparkle:edSignature="oMKhctFIr8Uh/EiakLAQh95o+sqkp9ThREqATRAos5Gm6xoT05ZE/XYPVmpglqS8AoHM6rOqGex+XRVYxdeLCQ=="/>
+        </item>
     </channel>
 </rss>
